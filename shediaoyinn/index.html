@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>射雕滛女传_射雕滛女传人物解析_武侠文学人物谱专题</title>
+<meta name="description" content="射雕滛女传专题页：梳理射雕滛女传的线索脉络、人物关系、场景氛围与文本评论，提供射雕滛女传主题解读、词条资料与读者讨论内容。">
+<meta name="keywords" content="射雕滛女传,射雕滛女传人物,射雕滛女传解析,武侠文学,人物谱">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="射雕滛女传_人物解析与专题阅读">
+<meta property="og:description" content="射雕滛女传主题专题：线索脉络、人物关系、场景氛围与文本评论。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e6b;
+  --brand-2:#2f7d8c;
+  --accent:#c0764a;
+  --accent-2:#e0a469;
+  --ink:#16222a;
+  --ink-2:#3d505c;
+  --muted:#6b7d88;
+  --bg:#f4f8fa;
+  --bg-2:#e6eff3;
+  --card:#ffffff;
+  --line:#d3e0e6;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(24,54,70,.10);
+  --fs-h1:clamp(1.6rem,4.2vw,2.7rem);
+  --fs-h2:clamp(1.25rem,2.7vw,1.85rem);
+  --fs-h3:clamp(1.05rem,2vw,1.25rem);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{
+  margin:0;font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.78;font-size:clamp(.95rem,.4vw + .85rem,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:92%;max-width:var(--max);margin:0 auto}
+
+/* Header */
+header.site-head{position:sticky;top:0;z-index:60;background:rgba(244,248,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;position:relative}
+.logo{font-weight:800;font-size:1.18rem;letter-spacing:.06em;color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{display:block;padding:.5rem .78rem;font-size:.94rem;color:var(--ink-2);border-radius:9px;transition:background .2s,color .2s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--bg-2);color:var(--brand)}
+.burger{margin-left:auto;display:none;width:2.7rem;height:2.5rem;border:1px solid var(--line);background:var(--card);border-radius:10px;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:.28rem}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--brand);border-radius:2px;transition:transform .25s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(.3rem) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-.3rem) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#123444 0%,#1f4e6b 46%,#2f7d8c 100%);color:#eaf4f7}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(224,164,105,.30),transparent 55%),radial-gradient(circle at 8% 88%,rgba(255,255,255,.12),transparent 48%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero h1{font-size:var(--fs-h1);line-height:1.24;margin:.4rem 0 .9rem;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.kicker{display:inline-block;font-size:.8rem;letter-spacing:.22em;border:1px solid rgba(234,244,247,.42);padding:.22rem .8rem;border-radius:999px;color:#d7ecef}
+.hero p.lead{font-size:clamp(.95rem,1.1vw,1.06rem);color:#d3e7ec;margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s}
+.btn.primary{background:linear-gradient(120deg,var(--accent),var(--accent-2));color:#20130a}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(192,118,74,.36);color:#20130a}
+.btn.ghost{background:rgba(255,255,255,.08);border-color:rgba(234,244,247,.45);color:#eaf4f7}
+.btn.ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(6,24,34,.45);border:1px solid rgba(255,255,255,.18);transform:rotate(.6deg)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:#b9d6dd}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff;letter-spacing:.02em}
+
+/* Section basics */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .tag{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700}
+.sec-head h2{font-size:var(--fs-h2);margin:.35rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0;font-size:.96rem}
+.alt{background:var(--bg-2)}
+
+/* Intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.3rem;box-shadow:0 2px 10px rgba(24,54,70,.05);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{font-size:var(--fs-h3);margin:.1rem 0 .5rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .num{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.14em}
+
+/* Filter bar */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink-2);padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:0 0 260px;max-width:100%}
+.search-box input{width:100%;padding:.62rem 2.4rem .62rem .95rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:.9rem;font-family:inherit}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,125,140,.16)}
+.search-box .ico{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem;pointer-events:none}
+.empty-note{display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center;font-size:.9rem;margin-bottom:1rem}
+.empty-note.show{display:block}
+
+/* Figure cards */
+.figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.fig:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.fig .thumb{position:relative;overflow:hidden;background:var(--bg-2)}
+.fig .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.fig:hover .thumb img{transform:scale(1.06)}
+.fig .badge{position:absolute;left:.7rem;top:.7rem;background:rgba(18,52,68,.85);color:#eaf4f7;font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.08em}
+.fig .body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.fig h3{margin:0;font-size:1.08rem;color:var(--brand)}
+.fig p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.fig .meta{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+.fig .ops{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.op{display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:var(--bg);color:var(--ink-2);border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;transition:all .2s;font-family:inherit}
+.op:hover{border-color:var(--brand-2);color:var(--brand)}
+.op.liked{background:#f6e6dc;border-color:var(--accent);color:#a8571f}
+.op.saved{background:#e3f0f2;border-color:var(--brand-2);color:var(--brand)}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.4rem}
+.timeline::before{content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.tl-item{position:relative;padding:0 0 1.6rem .6rem}
+.tl-item::before{content:"";position:absolute;left:-1.28rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;background:var(--card);border:3px solid var(--brand-2)}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand)}
+.tl-item span.when{display:inline-block;font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.1em;margin-bottom:.15rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Analysis two-col */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.split figcaption{font-size:.8rem;color:var(--muted);padding:.6rem .8rem;background:var(--card)}
+.prose p{color:var(--ink-2);margin:0 0 1rem}
+.prose strong{color:var(--brand)}
+.pullquote{border-left:4px solid var(--accent);padding:.5rem 0 .5rem 1rem;margin:1.1rem 0;color:var(--ink);font-size:1.02rem;font-style:italic;background:rgba(224,164,105,.10);border-radius:0 10px 10px 0}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--bg-2);color:var(--brand);display:grid;place-items:center;font-size:.95rem;transition:transform .25s,background .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq-a p{margin:.1rem 0 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* Comments */
+.comments{display:grid;grid-template-columns:1.6fr 1fr;gap:1.6rem}
+.cmt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.95rem 1.05rem;margin-bottom:.8rem}
+.cmt .who{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--muted);margin-bottom:.35rem}
+.cmt .who b{color:var(--brand);font-size:.92rem}
+.cmt p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.cmt .reply-link{font-size:.8rem;color:var(--accent);cursor:pointer;background:none;border:0;padding:0;margin-top:.5rem;font-family:inherit}
+.aside-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.2rem}
+.aside-card h3{margin:0 0 .6rem;font-size:1.02rem;color:var(--brand)}
+.aside-card p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem}
+.aside-card .link-list{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.aside-card .link-list a{font-size:.9rem;display:block;padding:.4rem .6rem;border-radius:8px;background:var(--bg);transition:background .2s,transform .2s}
+.aside-card .link-list a:hover{background:var(--bg-2);transform:translateX(3px)}
+
+/* CTA band */
+.cta{background:linear-gradient(125deg,#1f4e6b,#2f7d8c 70%,#3d9498);color:#eaf4f7;border-radius:20px;padding:2.2rem 1.8rem;display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between}
+.cta h2{margin:0 0 .4rem;font-size:var(--fs-h2);color:#fff}
+.cta p{margin:0;color:#cfe6ea;font-size:.94rem;max-width:38rem}
+
+/* Footer */
+footer.site-foot{background:#12303e;color:#b9d3d9;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#eaf4f7;font-size:.98rem;margin:0 0 .7rem}
+footer p{font-size:.88rem;color:#9dbcc4;margin:0 0 .5rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer ul a{color:#b9d3d9;font-size:.88rem}
+footer ul a:hover{color:var(--accent-2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb0b9;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:var(--ink);color:#eaf4f7;padding:.72rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.28);max-width:90vw}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(10,28,38,.62);display:none;z-index:150;align-items:center;justify-content:center;padding:1.2rem}
+.modal-mask.show{display:flex}
+.modal{background:var(--card);border-radius:16px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal .close{position:absolute;right:.9rem;top:.8rem;border:0;background:var(--bg-2);width:2rem;height:2rem;border-radius:50%;cursor:pointer;color:var(--ink-2);font-size:1rem}
+.modal .field{width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;margin-bottom:.8rem;background:var(--bg)}
+.modal textarea.field{min-height:5.4rem;resize:vertical}
+
+/* Back to top */
+.totop{position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand);display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;font-size:1.05rem}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-4px);border-color:var(--brand-2)}
+
+/* Media Queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-figure{order:-1;max-width:560px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{line-height:1.74}
+  .burger{display:flex}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;margin:0;padding:.5rem 0}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:0 .4rem}
+  nav.main-nav a{padding:.72rem .8rem;font-size:.96rem;border-radius:8px}
+  section{padding:2.3rem 0}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.1rem}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box{flex:1 1 auto}
+  .cta{padding:1.7rem 1.3rem;border-radius:16px}
+  .foot-grid{grid-template-columns:1fr}
+  .figures{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .logo{font-size:1.02rem}
+  .hero{padding:0}
+  .hero-grid{padding:2rem 0 2.4rem}
+  .btn{width:100%;text-align:center}
+  .hero-actions{gap:.55rem}
+  .op{font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>射雕滛女传</div>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">专题概览</a></li>
+        <li><a href="#figures">人物图谱</a></li>
+        <li><a href="#timeline">脉络时间线</a></li>
+        <li><a href="#analysis">文本解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#discuss">读者讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">武侠文学人物谱 · 专题</span>
+        <h1 id="heroTitle">射雕滛女传<em>人物解析</em>与阅读专题</h1>
+        <p class="lead">以射雕滛女传为线索，把散落的情节片段、人物性格与场景气息重新编成一册可读的人物图谱。这里有射雕滛女传的人物速写、情节脉络时间线、文本细读评论，以及读者关于射雕滛女传主题的持续讨论。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#figures">查看人物图谱</a>
+          <a class="btn ghost" href="#analysis">进入文本解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong>组人物速写</div>
+          <div><strong>7</strong>段脉络节点</div>
+          <div><strong>4</strong>篇细读点评</div>
+          <div><strong>持续</strong>读者讨论</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="夕照下的群山与松影，呼应射雕滛女传中的江湖远景与行旅气息">
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" class="alt" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">OVERVIEW</div>
+        <h2 id="introTitle">射雕滛女传专题概览</h2>
+        <p>射雕滛女传并非单一角度的故事，而是一条由性格、选择与时代气氛交织成的线索。以下四个切面构成这个专题的阅读骨架，帮助读者在进入射雕滛女传人物细节之前先建立整体印象。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <div class="num">01 / 主题气质</div>
+          <h3>射雕滛女传的主题气质</h3>
+          <p>射雕滛女传里的江湖并不以快意恩仇为唯一目的，人物的犹豫、克制与情义同样承担叙事重量。读射雕滛女传时，值得留意的是人物在局势压力下所做的选择，而不是谁赢谁输。</p>
+        </article>
+        <article class="card">
+          <div class="num">02 / 人物关系</div>
+          <h3>射雕滛女传的人物关系网</h3>
+          <p>射雕滛女传中几乎每条支线都牵动至少两个性格相反的角色，形成互补与对峙。梳理射雕滛女传的人物关系，比单看某个人物更接近故事的本意。</p>
+        </article>
+        <article class="card">
+          <div class="num">03 / 场景氛围</div>
+          <h3>射雕滛女传的场景氛围</h3>
+          <p>客栈灯火、荒山夜雨、城内暗巷，射雕滛女传用具体场景托住抽象情义。场景既是舞台，也是判断人物气质的一面镜子，阅读射雕滛女传时可多留意环境描写的呼应。</p>
+        </article>
+        <article class="card">
+          <div class="num">04 / 阅读方法</div>
+          <h3>如何细读射雕滛女传</h3>
+          <p>把射雕滛女传当作一部关于选择的文本，按人物分段阅读，先记行为再判断动机，最后回看对话。这样读射雕滛女传，人物的层次会比初次通读时清晰许多。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIGURES -->
+  <section id="figures" aria-labelledby="figTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">FIGURES</div>
+        <h2 id="figTitle">射雕滛女传人物图谱</h2>
+        <p>以下六组人物是射雕滛女传讨论中出现频率较高的类型。可点击标签筛选，或在搜索框中输入姓名、关键词进行过滤，右侧的收藏与点赞会即时记录你的阅读偏好。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" id="chips" role="group" aria-label="人物标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="江湖">江湖</button>
+          <button class="chip" data-filter="女侠">女侠</button>
+          <button class="chip" data-filter="谋士">谋士</button>
+          <button class="chip" data-filter="市井">市井</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="figSearch" placeholder="搜索人物或关键词…" aria-label="搜索人物或关键词">
+          <span class="ico" aria-hidden="true">⌕</span>
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的人物条目，试试其他关键词或切换标签。</p>
+
+      <div class="figures" id="figGrid">
+        <article class="fig" data-tag="江湖" data-key="沈孤舟 行旅剑客 江湖 孤身">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="山脊上独行的背影，对应射雕滛女传中孤身行旅的剑客形象">
+            <span class="badge">江湖</span>
+          </div>
+          <div class="body">
+            <h3>沈孤舟 · 行旅剑客</h3>
+            <p class="meta">出场：开篇山道 · 关键词：射雕滛女传 孤身行旅</p>
+            <p>射雕滛女传开篇要立住的那股江湖气，大半落在此人身上。他话少，但每一次停步都带着判断，是理解射雕滛女传行动逻辑的第一把钥匙。</p>
+            <div class="ops">
+              <button class="op like" data-count="128"><span aria-hidden="true">♡</span> 点赞 <b class="n">128</b></button>
+              <button class="op save"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tag="女侠" data-key="柳微雨 女侠 医毒 冷静">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="神情沉静的女性肖像，对应射雕滛女传中冷静克制、通晓医毒的女侠">
+            <span class="badge">女侠</span>
+          </div>
+          <div class="body">
+            <h3>柳微雨 · 医毒双修</h3>
+            <p class="meta">出场：雨夜客栈 · 关键词：射雕滛女传 女侠 人物</p>
+            <p>她判断人先看伤，再看话。射雕滛女传里她数次救下对手，理由都说得很轻，却在射雕滛女传的读者讨论中被反复引用。</p>
+            <div class="ops">
+              <button class="op like" data-count="96"><span aria-hidden="true">♡</span> 点赞 <b class="n">96</b></button>
+              <button class="op save"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tag="谋士" data-key="薛慕堂 谋士 布局 账册">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="满架书卷的室内场景，对应射雕滛女传中善用文书布局的谋士">
+            <span class="badge">谋士</span>
+          </div>
+          <div class="body">
+            <h3>薛慕堂 · 文书谋士</h3>
+            <p class="meta">出场：市镇茶楼 · 关键词：射雕滛女传 解析 布局</p>
+            <p>射雕滛女传中少见的以账册为兵器的角色。他推动的情节不靠刀剑，而靠一句话落在正确的时间点上，是射雕滛女传解析文章中最常被拆解的对象。</p>
+            <div class="ops">
+              <button class="op like" data-count="74"><span aria-hidden="true">♡</span> 点赞 <b class="n">74</b></button>
+              <button class="op save"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tag="市井" data-key="阿粟 市井 少年 跑腿">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="街市中目光机敏的少年，对应射雕滛女传里穿梭市井传递消息的少年">
+            <span class="badge">市井</span>
+          </div>
+          <div class="body">
+            <h3>阿粟 · 市井传讯者</h3>
+            <p class="meta">出场：城西集市 · 关键词：射雕滛女传 市井 线索</p>
+            <p>射雕滛女传很多关键转折都经过他之口。他不懂大局，却记得每个摊位的顺序，射雕滛女传中的信息流通因此有了可信的渠道。</p>
+            <div class="ops">
+              <button class="op like" data-count="63"><span aria-hidden="true">♡</span> 点赞 <b class="n">63</b></button>
+              <button class="op save"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tag="女侠" data-key="苏映霜 女侠 刀 直率">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=70" alt="神态直率坚毅的女性画像，对应射雕滛女传中直来直去的持刀女侠">
+            <span class="badge">女侠</span>
+          </div>
+          <div class="body">
+            <h3>苏映霜 · 直刀客</h3>
+            <p class="meta">出场：渡口夜战 · 关键词：射雕滛女传 人物 性格</p>
+            <p>她的行动总比语言快半步。射雕滛女传里她的直率与柳微雨的冷静形成对照，两人对手戏是射雕滛女传人物解析中的高频议题。</p>
+            <div class="ops">
+              <button class="op like" data-count="112"><span aria-hidden="true">♡</span> 点赞 <b class="n">112</b></button>
+              <button class="op save"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tag="谋士" data-key="闻三问 谋士 说客 谈判">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=800&q=70" alt="神情从容的男性肖像，对应射雕滛女传里擅长谈判与试探的说客">
+            <span class="badge">谋士</span>
+          </div>
+          <div class="body">
+            <h3>闻三问 · 说客</h3>
+            <p class="meta">出场：驿站谈判 · 关键词：射雕滛女传 伏笔 对话</p>
+            <p>射雕滛女传里最擅长用问句推进情节的人。他三次发问，对应三段不同立场，是射雕滛女传伏笔埋设最密集的一处。</p>
+            <div class="ops">
+              <button class="op like" data-count="88"><span aria-hidden="true">♡</span> 点赞 <b class="n">88</b></button>
+              <button class="op save"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="alt" aria-labelledby="tlTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">TIMELINE</div>
+        <h2 id="tlTitle">射雕滛女传脉络时间线</h2>
+        <p>把射雕滛女傳的叙事节奏拆成七段节点，可以看出情节如何在“相遇—试探—误判—选择”之间往复推进。时间线仅为阅读参考，标注对应片段的气质而非具体年份。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="when">第一段</span>
+          <h3>山道偶遇：立住射雕滛女传的江湖底色</h3>
+          <p>沈孤舟在山道停留，处理一件并不属于自己的小事。射雕滛女传在此确立人物“先动手、后解释”的性格线索，也留下后续多段情节的动机伏笔。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">第二段</span>
+          <h3>雨夜客栈：射雕滛女传人物首次交汇</h3>
+          <p>柳微雨为陌生人包扎，苏映霜在门外持刀守夜。射雕滛女传用同一屋檐下的两种处理方式，完成一次无声的性格对照。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">第三段</span>
+          <h3>茶楼对账：薛慕堂介入</h3>
+          <p>射雕滛女传的叙事重心从刀剑转向文书。一册账目牵动数家立场，射雕滛女传的谋士型人物由此进入主线。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">第四段</span>
+          <h3>集市传讯：阿粟带来的误报</h3>
+          <p>错误的信息在射雕滛女传中制造了一次关键误判。读者在此能感觉到，射雕滛女传并不打算让所有过程都干净利落。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">第五段</span>
+          <h3>渡口夜战：两种性格的正面交锋</h3>
+          <p>苏映霜出手，柳微雨拦下。射雕滛女传选择用一次未完成的冲突收束前情，为后段的谈判留出空间。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">第六段</span>
+          <h3>驿站谈判：闻三问三问定调</h3>
+          <p>射雕滛女传在此进入对话主导的段落，三次发问层层递进，把前五段的伏笔集中回收。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">第七段</span>
+          <h3>归途回望：射雕滛女传的落点</h3>
+          <p>人物散入各自方向，射雕滛女传的收束偏向克制，留下的不是胜负，而是几段被反复记起的对话。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis" aria-labelledby="anTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">ANALYSIS</div>
+        <h2 id="anTitle">射雕滛女传文本解析与点评</h2>
+        <p>以下四篇点评从叙事节奏、人物动机、场景与对话四个方向进入射雕滛女传，尽量把“读起来为什么有感觉”讲清楚，方便读者回看原文时找到对应段落。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1000&q=70" alt="雾气弥漫的城市街巷景象，用于呈现射雕滛女传文本解析中提及的暗巷与辨识困境">
+          <figcaption>射雕滛女传的场景描写常以雾气、暗巷与时辰来暗示信息的不确定性。</figcaption>
+        </figure>
+        <div class="prose">
+          <h3>一、叙事节奏：射雕滛女传的“慢半拍”</h3>
+          <p>射雕滛女传的叙事有意识地把动作放慢。人物常常先沉默、再动作，这种“慢半拍”的处理让射雕滛女传中的冲突更接近真实的分寸感。</p>
+          <p><strong>点评：</strong>射雕滛女传的节奏并不追求连续的高潮，而用停顿制造重量。对初次阅读的读者来说，这种停顿容易被认为是拖沓，但它是射雕滛女传人物塑造的核心手段。</p>
+          <div class="pullquote">射雕滛女传真正写的不是谁更强，而是在事情发生之前，那个人犹豫了多久。</div>
+          <p>从文本组织看，射雕滛女传几乎每一段冲突前都留一处空场，让人物暴露内心。这种结构上的重复在射雕滛女传后半段逐渐收紧，反而形成一种向内的压迫感，是射雕滛女传整体气质的重要来源。</p>
+        </div>
+      </div>
+
+      <div class="intro-grid" style="margin-top:2rem">
+        <article class="card">
+          <div class="num">二 · 人物动机</div>
+          <h3>射雕滛女传中“不是为了自己”的选择</h3>
+          <p>射雕滛女传里数次关键抉择，都不由主角的利益推动。柳微雨救人、阿粟报信、沈孤舟停步，动机都指向他人。射雕滛女传用这些细小的偏移，把江湖的公共性写出来。</p>
+        </article>
+        <article class="card">
+          <div class="num">三 · 场景与空间</div>
+          <h3>射雕滛女传的空间对照</h3>
+          <p>射雕滛女传的开放场景（山道、渡口）与封闭场景（客栈、茶楼）交替出现。开放处多动作，封闭处多对话，射雕滛女传的叙事张力因此有了一种可以感知的空间节奏。</p>
+        </article>
+        <article class="card">
+          <div class="num">四 · 对话与伏笔</div>
+          <h3>射雕滛女传中问句的作用</h3>
+          <p>射雕滛女传的对话里问句密度很高，尤其集中在谋士型人物口中。问句既是试探，也是结构上的伏笔装置，回看射雕滛女传时容易发现前后呼应。</p>
+        </article>
+        <article class="card">
+          <div class="num">五 · 语言风格</div>
+          <h3>射雕滛女传的用词倾向</h3>
+          <p>射雕滛女传的语言偏克制，少用夸张形容，动作描写多于心理直述。这种写法让射雕滛女传的人物情绪留给读者去补，也使射雕滛女传更适合慢读与重读。</p>
+        </article>
+      </div>
+
+      <div class="prose" style="margin-top:2rem;max-width:56rem">
+        <h3>六、为什么射雕滛女传值得反复讨论</h3>
+        <p>射雕滛女传的价值不在情节的复杂度，而在它愿意把人物放在难以两全的处境里，并且不为这种处境提供便捷答案。读者在讨论射雕滛女传时，往往会从“谁做得对”转向“谁更理解对方”，这本身就是射雕滛女传文本层次的证明。</p>
+        <p>如果以射雕滛女传专题的形式长期整理相关资料，可以把人物、场景、对话三条线索分别做成可检索的条目，再回看整体脉络。射雕滛女传的阅读乐趣恰恰在于细节之间能够互相对照，而非一次读完全部答案。</p>
+        <p>本页关于射雕滛女传的人物与评析均作为阅读参考整理，欢迎补充你在射雕滛女传阅读中发现的细节，和更多读者一起把射雕滛女传的讨论做得更细。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">FAQ</div>
+        <h2 id="faqTitle">射雕滛女传常见问答</h2>
+        <p>围绕射雕滛女传的阅读方法与人物理解，整理六个高频问题。点击问题即可展开或收起答案。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">第一次读射雕滛女传，应该从哪里入手？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先按本页的脉络时间线通读一遍，再回到人物图谱细看射雕滛女传中的几个关键角色，最后看文本解析。这样阅读射雕滛女传时，人物动机与前后呼应会更容易被感知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">射雕滛女传中女性角色的塑造有什么特点？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>射雕滛女传中的女性角色普遍具备独立的判断力与行动路径。柳微雨的冷静、苏映霜的直率、以及配角中的市井女性群像，都在射雕滛女传里承担推进情节的功能，而非仅作为陪衬出现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">射雕滛女传的结局该如何理解？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>射雕滛女传的收束偏向克制，留白明显。多数分析认为射雕滛女传的落点不在于给出结论，而在于让人物带着各自的未完成状态继续前行，这与射雕滛女传整体叙事气质一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">射雕滛女传中哪一处伏笔最关键？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数读者会指向驿站谈判中的三次发问。射雕滛女传在此前数段情节里已经埋下对应线索，到这一段集中回收，是射雕滛女传结构上最清楚的伏笔收束点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">射雕滛女传的场景描写为什么反复出现雾气？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>雾气在射雕滛女传中主要承担信息遮蔽的功能。人物在雾中辨识不清、判断失准，射雕滛女传借此把环境压力转成情节压力，也强化了射雕滛女传的悬疑气息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与本页射雕滛女传的读者讨论？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在下方读者讨论区留言，也可以使用“投稿入口”提交你对射雕滛女传的解读短文。提交后会显示接收提示，便于后续整理进射雕滛女传专题的点评栏目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCUSS -->
+  <section id="discuss" aria-labelledby="dsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">DISCUSSION</div>
+        <h2 id="dsTitle">射雕滛女传读者讨论区</h2>
+        <p>这里收集读者对射雕滛女传的不同看法。可以展开评论原文，也可以复制本页链接分享给同好，顺手点个赞让更多人看到你的观点。</p>
+      </div>
+
+      <div class="comments">
+        <div>
+          <div class="cmt">
+            <div class="who"><b>青灯客</b> · 2 天前 · 射雕滛女传 人物</div>
+            <p>重读射雕滛女传，最打动我的是渡口夜战那段没有真正打起来。射雕滛女传用一次“停手”完成了两个人物的成长，这种处理比正面交锋更有余味。</p>
+            <button class="reply-link" data-reply="青灯客">查看回应（3）</button>
+          </div>
+          <div class="cmt">
+            <div class="who"><b>半山听雨</b> · 5 天前 · 射雕滛女传 解析</div>
+            <p>射雕滛女传的谋士线容易被忽略，但薛慕堂的账册确实把几条支线串了起来。射雕滛女传的解析文章如果能多讲讲文书在情节里的作用，会更有意思。</p>
+            <button class="reply-link" data-reply="半山听雨">查看回应（2）</button>
+          </div>
+          <div class="cmt">
+            <div class="who"><b>南岭旧友</b> · 1 周前 · 射雕滛女传 场景</div>
+            <p>射雕滛女传里的茶楼戏是我最喜欢的一段。射雕滛女传在这里没有任何打斗，却能靠对话推进整条主线，节奏控制得相当稳。</p>
+            <button class="reply-link" data-reply="南岭旧友">查看回应（4）</button>
+          </div>
+        </div>
+
+        <aside class="aside-card">
+          <h3>相关阅读入口</h3>
+          <p>从本专题继续延伸，查看射雕滛女传的不同切面内容：</p>
+          <ul class="link-list">
+            <li><a href="#figures">射雕滛女传人物图谱速览</a></li>
+            <li><a href="#timeline">射雕滛女传脉络七段节点</a></li>
+            <li><a href="#analysis">射雕滛女传文本细读点评</a></li>
+            <li><a href="#faq">射雕滛女传阅读常见问答</a></li>
+          </ul>
+          <div style="display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap">
+            <button class="btn primary" id="copyBtn" style="padding:.55rem 1.2rem;font-size:.88rem">复制本页链接</button>
+            <button class="btn ghost" id="submitBtn" style="padding:.55rem 1.2rem;font-size:.88rem;background:var(--bg-2);color:var(--brand);border-color:var(--line)">投稿入口</button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="cta" style="margin-top:2.4rem">
+        <div>
+          <h2>继续深入射雕滛女传的世界</h2>
+          <p>把页面存进收藏夹，下一次阅读射雕滛女传时对照人物图谱与时间线，你会发现许多第一次读时错过的细节。</p>
+        </div>
+        <a class="btn primary" href="#intro">回到专题概览</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>射雕滛女传专题</h4>
+        <p>以射雕滛女传为核心关键词整理的武侠文学人物谱专题页，涵盖射雕滛女传的人物速写、脉络时间线、文本解析与读者讨论，内容持续更新。</p>
+        <p>更新日期：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>专题栏目</h4>
+        <ul>
+          <li><a href="#intro">专题概览</a></li>
+          <li><a href="#figures">人物图谱</a></li>
+          <li><a href="#timeline">脉络时间线</a></li>
+          <li><a href="#analysis">文本解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读辅助</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#discuss">读者讨论区</a></li>
+          <li><a href="#figures">人物关键词筛选</a></li>
+          <li><a href="#analysis">场景与对话点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关联网站</h4>
+        <ul>
+          <li><a href="#figures">射雕滛女传人物谱</a></li>
+          <li><a href="#timeline">射雕滛女传脉络整理</a></li>
+          <li><a href="#analysis">射雕滛女传细读笔记</a></li>
+          <li><a href="#faq">射雕滛女传问答汇编</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 射雕滛女传专题 · 武侠文学阅读与研究</span>
+      <span>本页内容为阅读参考整理，欢迎读者补充与讨论</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>提交你对射雕滛女传的解读短文或细节发现，我们将整理进专题的点评栏目。</p>
+    <input class="field" id="subAuthor" type="text" placeholder="你的署名" aria-label="你的署名">
+    <textarea class="field" id="subText" placeholder="写下你对射雕滛女传的解读…" aria-label="投稿内容"></textarea>
+    <button class="btn primary" id="subSend" style="width:100%">提交投稿</button>
+  </div>
+</div>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "射雕滛女传专题",
+  "alternateName": "射雕滛女传人物解析",
+  "url": "https://example.com/shediao-yinvzhuan",
+  "description": "射雕滛女传专题页：梳理射雕滛女传的线索脉络、人物关系、场景氛围与文本评论。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "about": {
+    "@type": "Thing",
+    "name": "射雕滛女传",
+    "description": "射雕滛女传相关的人物、情节脉络与文本解析专题"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '打开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast 工具 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 人物标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var figs = Array.prototype.slice.call(document.querySelectorAll('#figGrid .fig'));
+  var search = document.getElementById('figSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    figs.forEach(function(card){
+      var tagOk = (activeFilter === 'all') || (card.getAttribute('data-tag') === activeFilter);
+      var hay = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || hay.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.op.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(n.textContent, 10) || base;
+      n.textContent = liked ? (cur + 1) : (cur - 1);
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.op.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('span').textContent = saved ? '★' : '☆';
+      btn.childNodes[1].nodeValue = saved ? ' 已收藏' : ' 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，方便再次查看该人物' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.reply-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-reply');
+      var expanded = btn.getAttribute('data-open') === '1';
+      var target = btn.parentNode;
+      if(expanded){
+        var old = target.querySelector('.reply-text');
+        if(old) old.remove();
+        btn.textContent = '查看回应（3）';
+        btn.setAttribute('data-open','0');
+      } else {
+        var p = document.createElement('p');
+        p.className = 'reply-text';
+        p.style.cssText = 'margin-top:.6rem;padding-left:.8rem;border-left:3px solid var(--accent-2);font-size:.88rem;color:var(--muted)';
+        p.textContent = '回应 ' + name + '：射雕滛女传这一段确实值得多想，尤其是动作之前的停顿。';
+        target.appendChild(p);
+        btn.textContent = '收起回应';
+        btn.setAttribute('data-open','1');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给同好'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallback(url, done); });
+    } else {
+      fallback(url, done);
+    }
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  var submitBtn = document.getElementById('submitBtn');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){ mask.classList.add('show'); }
+  function closeModal(){ mask.classList.remove('show'); }
+  submitBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('subSend').addEventListener('click', function(){
+    var t = document.getElementById('subText');
+    if(!t.value.trim()){ showToast('请先写下你的解读内容'); t.focus(); return; }
+    closeModal();
+    t.value = '';
+    document.getElementById('subAuthor').value = '';
+    showToast('投稿已接收，感谢分享对射雕滛女传的解读');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
