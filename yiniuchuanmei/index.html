@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一牛传媒视频_品牌视频制作与短视频营销_企业宣传片拍摄服务</title>
+<meta name="description" content="一牛传媒视频专注品牌视频制作与短视频营销，提供企业宣传片、产品广告、直播内容与账号代运营服务，以创意与数据驱动，助力品牌高效传播。">
+<meta name="keywords" content="一牛传媒视频,视频制作,短视频营销,企业宣传片,品牌视频">
+<meta name="theme-color" content="#134e5e">
+<link rel="canonical" href="https://www.yiniuchuanmei.example/">
+<style>
+:root{
+  --brand:#0f5c6b;
+  --brand-2:#0a3c47;
+  --brand-3:#1a8a9e;
+  --accent:#f2a03d;
+  --accent-2:#ffc97a;
+  --ink:#12252b;
+  --ink-2:#3b5560;
+  --line:#d5e3e6;
+  --bg:#f4fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,92,107,.10);
+  --shadow-lift:0 16px 40px rgba(15,92,107,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-3)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* ===== 顶栏 ===== */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-2);white-space:nowrap}
+.logo:hover{color:var(--brand)}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;box-shadow:0 6px 14px rgba(15,92,107,.28);flex:none}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;padding:.42rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e4f2f4;color:var(--brand-2)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-cta{display:inline-flex;align-items:center;gap:.4rem;background:var(--accent);color:#3a2100;font-weight:700;padding:.5rem 1.05rem;border-radius:10px;font-size:.92rem;border:none;cursor:pointer;transition:.2s}
+.nav-cta:hover{background:var(--accent-2);color:#3a2100;transform:translateY(-1px)}
+.burger{display:none;width:44px;height:44px;border-radius:11px;border:1px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{width:20px;height:2px;background:var(--brand-2);border-radius:2px;transition:.25s}
+
+/* ===== 首屏 ===== */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 420px at 82% -8%,rgba(26,138,158,.30),transparent 60%),
+  radial-gradient(700px 360px at 6% 110%,rgba(242,160,61,.22),transparent 62%),
+  linear-gradient(160deg,#0b3d48,#0f5c6b 58%,#13798c);
+  color:#eaf7f9;padding:clamp(2.6rem,7vw,5.4rem) 0 clamp(2.4rem,6vw,4.6rem)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);color:#eaf7f9;padding:.3rem .85rem;border-radius:999px;font-size:.82rem;margin-bottom:1.1rem}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--accent-2);display:inline-block}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero h1 em{font-style:normal;color:var(--accent-2);border-bottom:3px solid rgba(242,160,61,.55);padding-bottom:2px}
+.hero-sub{font-size:clamp(.98rem,1.6vw,1.1rem);color:#c7e6eb;max-width:34em;margin-bottom:1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn-primary{background:var(--accent);color:#3a2100}
+.btn-primary:hover{background:var(--accent-2);color:#3a2100;transform:translateY(-2px);box-shadow:0 12px 24px rgba(242,160,61,.32)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem 2.4rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#a9d2d9}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:0 26px 60px rgba(4,32,38,.45);border:4px solid rgba(255,255,255,.16)}
+.hero-play{position:absolute;inset:auto 12px 12px auto;background:rgba(255,255,255,.94);color:var(--brand-2);border-radius:12px;padding:.5rem .9rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow)}
+
+/* ===== 通用 section ===== */
+section{padding:clamp(2.6rem,6vw,4.8rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--brand-3);text-transform:uppercase;margin-bottom:.5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== 服务卡片 ===== */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .24s,box-shadow .24s,border-color .24s}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lift);border-color:#b6d7dc}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dbecef}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tag{position:absolute;top:10px;left:10px;background:rgba(15,92,107,.92);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:7px;font-weight:600}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-body h3{margin-bottom:.4rem;color:var(--brand-2)}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:#69838c;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{display:inline-flex;align-items:center;gap:.3rem;background:#eef7f8;border:1px solid #cfe6ea;color:var(--brand-2);border-radius:999px;padding:.22rem .7rem;font-size:.8rem;font-weight:600;cursor:pointer;transition:.2s}
+.like-btn:hover{background:#dcf0f3}
+.like-btn.on{background:var(--accent);border-color:var(--accent);color:#3a2100}
+.like-btn.on .heart{transform:scale(1.18)}
+.heart{display:inline-block;transition:transform .2s}
+
+/* ===== 数据条 ===== */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.metric{background:linear-gradient(160deg,#ffffff,#eef7f9);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1rem;box-shadow:var(--shadow)}
+.metric b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2}
+.metric span{font-size:.86rem;color:var(--ink-2)}
+
+/* ===== 案例筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.case{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.24s;display:flex;flex-direction:column}
+.case:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift)}
+.case figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#dbecef}
+.case figure img{width:100%;height:100%;object-fit:cover}
+.case-body{padding:.95rem 1.1rem 1.1rem}
+.case-body h3{font-size:1rem;margin-bottom:.3rem;color:var(--brand-2)}
+.case-body p{font-size:.88rem;color:var(--ink-2);margin-bottom:.7rem}
+.case-foot{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;font-size:.78rem;color:#69838c}
+.pill{background:#eef7f8;border-radius:6px;padding:.12rem .5rem;color:var(--brand-2);font-weight:600}
+.fav-btn{background:none;border:1px solid var(--line);border-radius:8px;padding:.2rem .6rem;font-size:.78rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.fav-btn:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.fav-btn.on{background:var(--accent);border-color:var(--accent);color:#3a2100;font-weight:700}
+.no-result{display:none;padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);text-align:center;color:var(--ink-2);background:#fff}
+
+/* ===== 流程 ===== */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative;box-shadow:var(--shadow);transition:.24s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift)}
+.step::before{counter-increment:step;content:"0" counter(step);position:absolute;top:-14px;left:16px;background:var(--brand);color:#fff;font-size:.78rem;font-weight:800;border-radius:8px;padding:.15rem .55rem;letter-spacing:.06em}
+.step h3{margin-top:.5rem;font-size:1rem;color:var(--brand-2)}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* ===== 观点/资讯 ===== */
+.insight-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.insight-main img{border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:1rem}
+.insight-main h3{color:var(--brand-2)}
+.insight-main p{color:var(--ink-2);font-size:.95rem}
+.insight-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.insight-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);border-radius:12px;padding:.9rem 1rem;box-shadow:var(--shadow);transition:.2s}
+.insight-item:hover{border-left-color:var(--accent);transform:translateX(3px)}
+.insight-item h4{margin:0 0 .25rem;font-size:.95rem;color:var(--brand-2)}
+.insight-item p{margin:0;font-size:.85rem;color:var(--ink-2)}
+.insight-item time{font-size:.76rem;color:#7b949b}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(15,92,107,.06)}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-2);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit}
+.faq-q .ic{transition:transform .25s;color:var(--brand-3);font-weight:800;flex:none}
+.faq.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a div{padding:0 1.1rem 1rem}
+.faq.open .faq-a{max-height:340px}
+
+/* ===== 联系 ===== */
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:start}
+.contact-card{background:linear-gradient(160deg,#0d4d59,#13798c);color:#eaf7f9;border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow-lift)}
+.contact-card h2{color:#fff}
+.contact-card p{color:#c7e6eb;font-size:.94rem}
+.contact-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem;font-size:.94rem}
+.contact-list li{display:flex;gap:.6rem;align-items:flex-start}
+.contact-list b{color:var(--accent-2);font-weight:700;flex:none}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.86rem;font-weight:700;color:var(--brand-2);margin-bottom:.3rem}
+.field input,.field textarea,.field select{width:100%;font-family:inherit;font-size:.94rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;background:#fbfeff;color:var(--ink);transition:.2s}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brand-3);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(26,138,158,.16)}
+.form-note{font-size:.8rem;color:#69838c;margin:.5rem 0 0}
+
+/* ===== 页脚 ===== */
+footer{background:#0a333c;color:#b8d4d9;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer a{color:#b8d4d9}
+footer a:hover{color:var(--accent-2)}
+.foot-links{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.foot-brand p{font-size:.9rem;color:#9dbfc5;max-width:26rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8aaeb5}
+
+/* ===== 悬浮工具 ===== */
+.float-tools{position:fixed;right:18px;bottom:20px;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.tool-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-2);font-size:1rem;cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow);transition:.2s;font-weight:700}
+.tool-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-2px)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#0f3d47;color:#fff;padding:.62rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 弹窗 ===== */
+.modal{position:fixed;inset:0;background:rgba(6,30,35,.55);display:none;place-items:center;z-index:130;padding:1rem}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lift);position:relative}
+.modal-box h3{margin-bottom:.5rem;color:var(--brand-2)}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-close{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink-2);font-size:1rem}
+.modal-close:hover{background:#eef7f8}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;max-width:min(560px,100%)}
+  .svc-grid,.case-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .insight-grid,.contact-wrap{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.2rem;
+    box-shadow:0 18px 30px rgba(15,92,107,.12);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;font-size:.98rem}
+  .burger{display:flex}
+  .nav-cta{display:none}
+  .nav-wrap{padding:.55rem 0}
+  .svc-grid,.case-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr;gap:.8rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem 1.6rem}
+  .float-tools{right:12px;bottom:14px}
+  .tool-btn{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="一牛传媒视频首页">
+      <span class="logo-mark" aria-hidden="true">牛</span>
+      <span>一牛传媒视频</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#service" class="active">核心服务</a></li>
+        <li><a href="#cases">案例作品</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" id="openModalBtn" type="button">预约沟通</button>
+    <button class="burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><i aria-hidden="true"></i>一牛传媒视频 · 品牌影像全案团队</span>
+        <h1 id="heroTitle">一牛传媒视频，让每一支<em>品牌影像</em>都有传播力</h1>
+        <p class="hero-sub">从企业宣传片、产品广告到短视频账号代运营，一牛传媒视频以策略先行、创意落地、数据复盘的方式，为品牌搭建可持续的内容生产与传播体系，让视频不止好看，更被看见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看案例作品</a>
+          <a class="btn btn-ghost" href="#process">了解合作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>680+</b><span>累计交付视频项目</span></div>
+          <div><b>120+</b><span>合作品牌与机构</span></div>
+          <div><b>9.6/10</b><span>客户复购满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=70" alt="一牛传媒视频的拍摄团队在片场调试摄影机与灯光" loading="eager" width="900" height="600">
+        <span class="hero-play">▶ 片场实录 · 创意落地</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心服务 -->
+  <section id="service" aria-labelledby="svcTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Core Services</span>
+        <h2 id="svcTitle">一牛传媒视频的核心服务矩阵</h2>
+        <p>围绕品牌在不同阶段的内容需求，一牛传媒视频将策划、拍摄、后期与投放串成一条完整链路，让每一次视频投入都能沉淀为品牌资产。</p>
+      </div>
+      <div class="svc-grid">
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="企业宣传片拍摄现场，导演与摄影团队沟通分镜" loading="lazy" width="800" height="500">
+            <span class="card-tag">品牌形象</span>
+          </div>
+          <div class="card-body">
+            <h3>企业宣传片制作</h3>
+            <p>从品牌定位梳理到分镜脚本，一牛传媒视频用电影级镜头语言呈现企业实力、产线工艺与团队气质，适用于官网首页、招商路演与展会大屏。</p>
+            <div class="card-meta">
+              <span>交付周期 4～6 周</span>
+              <button class="like-btn" type="button" data-count="128"><span class="heart" aria-hidden="true">♡</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=70" alt="产品广告拍摄中的微距镜头与灯光布置" loading="lazy" width="800" height="500">
+            <span class="card-tag">产品种草</span>
+          </div>
+          <div class="card-body">
+            <h3>产品广告与电商视频</h3>
+            <p>针对新品上市与电商大促，一牛传媒视频以卖点拆解加场景化演绎的方式，产出主图视频、详情页短片与信息流素材，兼顾转化与品牌调性。</p>
+            <div class="card-meta">
+              <span>交付周期 7～15 天</span>
+              <button class="like-btn" type="button" data-count="203"><span class="heart" aria-hidden="true">♡</span><span class="num">203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="短视频账号运营团队在讨论内容选题与数据看板" loading="lazy" width="800" height="500">
+            <span class="card-tag">内容运营</span>
+          </div>
+          <div class="card-body">
+            <h3>短视频账号代运营</h3>
+            <p>一牛传媒视频提供选题库、脚本模板、拍摄排期与数据周报，按月稳定输出内容，帮助品牌账号从零启动，逐步建立稳定的粉丝增长节奏。</p>
+            <div class="card-meta">
+              <span>按月签约</span>
+              <button class="like-btn" type="button" data-count="176"><span class="heart" aria-hidden="true">♡</span><span class="num">176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="直播现场的多机位设备与导播台" loading="lazy" width="800" height="500">
+            <span class="card-tag">直播内容</span>
+          </div>
+          <div class="card-body">
+            <h3>直播与活动影像</h3>
+            <p>发布会、年会、行业论坛与带货直播，一牛传媒视频提供多机位导播、现场包装与精彩集锦剪辑，让线下活动的传播周期延长数倍。</p>
+            <div class="card-meta">
+              <span>按场次服务</span>
+              <button class="like-btn" type="button" data-count="94"><span class="heart" aria-hidden="true">♡</span><span class="num">94</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="后期剪辑师在调色台前处理画面色彩" loading="lazy" width="800" height="500">
+            <span class="card-tag">后期制作</span>
+          </div>
+          <div class="card-body">
+            <h3>后期剪辑与视觉包装</h3>
+            <p>调色、动效、字幕包装与声音设计由一牛传媒视频后期组统一完成，保证系列内容在视觉风格上保持连贯，形成可识别的品牌影像语言。</p>
+            <div class="card-meta">
+              <span>按项目报价</span>
+              <button class="like-btn" type="button" data-count="145"><span class="heart" aria-hidden="true">♡</span><span class="num">145</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="团队查看视频投放数据与传播效果报表" loading="lazy" width="800" height="500">
+            <span class="card-tag">数据复盘</span>
+          </div>
+          <div class="card-body">
+            <h3>传播策略与数据复盘</h3>
+            <p>视频上线不是终点，一牛传媒视频会跟踪完播率、互动率与转粉数据，输出复盘报告，为下一轮内容选题与投放策略提供依据。</p>
+            <div class="card-meta">
+              <span>季度/年度服务</span>
+              <button class="like-btn" type="button" data-count="87"><span class="heart" aria-hidden="true">♡</span><span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="alt-bg" aria-labelledby="metricTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Track Record</span>
+        <h2 id="metricTitle">用数字看一牛传媒视频的交付能力</h2>
+        <p>稳定的团队、标准化的流程与可追溯的项目管理，是一牛传媒视频持续交付高质量内容的底气。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>680+</b><span>视频项目交付总量</span></div>
+        <div class="metric"><b>48h</b><span>平均需求响应时间</span></div>
+        <div class="metric"><b>3.2亿</b><span>内容累计播放量</span></div>
+        <div class="metric"><b>92%</b><span>客户二次合作率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例 -->
+  <section id="cases" aria-labelledby="caseTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Selected Works</span>
+        <h2 id="caseTitle">一牛传媒视频的精选案例</h2>
+        <p>不同行业的品牌，面对的内容命题各不相同。以下案例展示了<span>一牛传媒视频</span>在品牌叙事、产品表达与账号运营上的具体实践。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例分类筛选">
+        <button class="chip on" type="button" data-filter="all">全部案例</button>
+        <button class="chip" type="button" data-filter="brand">品牌形象</button>
+        <button class="chip" type="button" data-filter="product">产品广告</button>
+        <button class="chip" type="button" data-filter="social">账号运营</button>
+        <button class="chip" type="button" data-filter="event">活动直播</button>
+      </div>
+
+      <div class="case-grid" id="caseGrid">
+
+        <article class="case" data-cat="brand">
+          <figure><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="智能制造企业宣传片中的现代化办公与产线场景" loading="lazy" width="800" height="450"></figure>
+          <div class="case-body">
+            <h3>智造企业 · 五年成长纪录片</h3>
+            <p>以创始人访谈与产线实拍双线并进，讲述一家制造企业从代工到自主品牌的转型故事。</p>
+            <div class="case-foot">
+              <span class="pill">品牌形象</span>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="product">
+          <figure><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=70" alt="耳机产品广告拍摄中的产品特写与光影层次" loading="lazy" width="800" height="450"></figure>
+          <div class="case-body">
+            <h3>消费电子 · 新品上市短片</h3>
+            <p>围绕降噪与佩戴感两个核心卖点，用三组生活场景演绎，配合信息流竖版素材同步分发。</p>
+            <div class="case-foot">
+              <span class="pill">产品广告</span>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="social">
+          <figure><img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=800&q=70" alt="短视频账号内容排期表与拍摄花絮" loading="lazy" width="800" height="450"></figure>
+          <div class="case-body">
+            <h3>本地生活 · 账号冷启动计划</h3>
+            <p>90天内完成选题库搭建与日更节奏，一牛传媒视频帮助账号完成从0到5万粉丝的稳定增长。</p>
+            <div class="case-foot">
+              <span class="pill">账号运营</span>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="event">
+          <figure><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="行业论坛现场的多机位直播与观众席全景" loading="lazy" width="800" height="450"></figure>
+          <div class="case-body">
+            <h3>行业峰会 · 多机位直播</h3>
+            <p>两天议程、四个分会场同步导播，一牛传媒视频在活动结束当晚完成精彩集锦交付。</p>
+            <div class="case-foot">
+              <span class="pill">活动直播</span>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="brand">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="企业招聘宣传片中的团队协作与办公场景" loading="lazy" width="800" height="450"></figure>
+          <div class="case-body">
+            <h3>科技公司 · 雇主品牌片</h3>
+            <p>用员工自述串联真实工作日常，一牛传媒视频以轻访谈形式呈现组织文化与成长通道。</p>
+            <div class="case-foot">
+              <span class="pill">品牌形象</span>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="product">
+          <figure><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="食品品牌广告拍摄中的产品摆盘与暖色灯光" loading="lazy" width="800" height="450"></figure>
+          <div class="case-body">
+            <h3>食品品牌 · 节日礼盒广告</h3>
+            <p>结合节令氛围与家庭场景，一牛传媒视频用暖色调镜头完成礼盒系列的三支竖版广告。</p>
+            <div class="case-foot">
+              <span class="pill">产品广告</span>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">暂无匹配的案例，试试切换其他分类。</p>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="alt-bg" id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">How We Work</span>
+        <h2 id="processTitle">一牛传媒视频的四步合作流程</h2>
+        <p>清晰的流程让沟通成本更低、交付更可控。每个阶段都有对应负责人与确认节点，避免返工与延期。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>了解品牌定位、目标受众与投放渠道，明确视频用途、时长与预算区间，形成需求清单。</p>
+        </div>
+        <div class="step">
+          <h3>创意策划</h3>
+          <p>一牛传媒视频输出创意方向、分镜脚本与拍摄方案，完成一次集中确认后进入筹备。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行</h3>
+          <p>制片统筹场地、演员与设备，按分镜推进拍摄，现场即时回看，减少后期风险。</p>
+        </div>
+        <div class="step">
+          <h3>后期交付</h3>
+          <p>粗剪、精剪、调色与声音设计三轮确认，交付多规格成片并提供传播建议清单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业观察 -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Insights</span>
+        <h2 id="insightTitle">一牛传媒视频的行业观察</h2>
+        <p>内容环境持续变化，一牛传媒视频在项目之外持续观察平台规则与用户口味，并把这些判断带回到每一次创作中。</p>
+      </div>
+      <div class="insight-grid">
+
+        <article class="insight-main">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="视频内容趋势相关的科技感视觉背景图" loading="lazy" width="900" height="520">
+          <h3>竖屏叙事正在重塑品牌视频的表达方式</h3>
+          <p>当用户的注意力更多集中在移动端，视频的前三秒比整支片子的质感更决定传播结果。一牛传媒视频在近两年的项目中发现，横屏宣传片与竖屏短视频的组合投放，往往比单一规格取得更好的曝光与转化。前者承担品牌形象与信任建立，后者承担触达与引流，两者共用一套视觉语言，反而能强化记忆点。</p>
+          <p>基于这一判断，一牛传媒视频在提案阶段就会同步规划横竖双版本，并在拍摄时预留二次构图空间。这样既不影响主片质感，也能在一次拍摄中产出足够多的短视频素材，降低品牌的整体内容成本。</p>
+        </article>
+
+        <ul class="insight-list">
+          <li class="insight-item">
+            <h4>真实感内容更易获得信任</h4>
+            <p>过度精致的摆拍正在失去优势，带有真实人物与环境的内容更容易引发互动与复看。</p>
+            <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          </li>
+          <li class="insight-item">
+            <h4>系列化比单支爆款更可持续</h4>
+            <p>固定栏目与统一视觉的系列内容，能帮助账号形成识别度，也为品牌积累内容资产。</p>
+            <time datetime="2026-11-10">2026 年 11 月 10 日</time>
+          </li>
+          <li class="insight-item">
+            <h4>数据复盘要前置到选题阶段</h4>
+            <p>把完播与互动数据用于下一轮选题，而不是只用于结果汇报，内容迭代会更快。</p>
+            <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          </li>
+          <li class="insight-item">
+            <h4>声音设计是被低估的一环</h4>
+            <p>环境音与配乐对观看完成率的影响明显，一牛传媒视频已将声音设计纳入标准流程。</p>
+            <time datetime="2026-10-15">2026 年 10 月 15 日</time>
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt-bg" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于一牛传媒视频的常见问题</h2>
+        <p>以下问题来自客户沟通中较集中的疑问，如有其他需求，欢迎通过页面底部的方式与一牛传媒视频联系。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">一支企业宣传片通常需要多长时间？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>常规时长为4到6周。其中策划与脚本约1周，前期筹备与人员场地协调约1周，拍摄1至2天，后期剪辑与确认约2周。若涉及多地拍摄或复杂特效，周期会相应延长，一牛传媒视频会在报价阶段给出明确排期。</div></div>
+        </div>
+
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">短视频账号代运营包含哪些内容？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>服务通常包含账号诊断、月度选题规划、脚本撰写、集中拍摄、后期剪辑、发布排期与月度数据报表。一牛传媒视频会按月安排一次复盘会议，根据数据调整下一阶段的选题方向与内容形式。</div></div>
+        </div>
+
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">可以只做后期剪辑不参与拍摄吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以。一牛传媒视频受理纯后期项目，包括素材整理、粗剪精剪、调色、字幕包装与声音处理。客户需提供完整的拍摄素材与明确的剪辑诉求，后期组会先输出一版结构样片用于方向确认。</div></div>
+        </div>
+
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">项目报价是根据什么计算的？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>主要取决于拍摄天数、人员与设备配置、场景与演员需求、后期复杂度以及成片规格数量。一牛传媒视频会根据需求清单给出分项报价，便于客户按优先级增减，避免一次性投入过大。</div></div>
+        </div>
+
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">成片版权归属如何约定？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>在合同约定的使用范围内，成片版权归属客户，可用于官网、社交平台、线下展会等渠道。若涉及第三方音乐、素材或演员肖像，一牛传媒视频会在合同中说明授权范围与期限，确保使用合规。</div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Get In Touch</span>
+        <h2 id="contactTitle">与一牛传媒视频聊聊你的下一个项目</h2>
+        <p>告诉我们品牌所处阶段与内容目标，一牛传媒视频会在两个工作日内给出初步思路与排期建议。</p>
+      </div>
+      <div class="contact-wrap">
+
+        <div class="contact-card">
+          <h2>内容合作请找我们</h2>
+          <p>无论是单支视频委托，还是长期内容共建，一牛传媒视频都愿意先听你说清楚需求，再谈怎么做。</p>
+          <ul class="contact-list">
+            <li><b>工作时间</b><span>周一至周五 09:30 - 18:30</span></li>
+            <li><b>商务邮箱</b><span>hello@yiniuchuanmei.example</span></li>
+            <li><b>合作咨询</b><span>400-820-0000 转 2</span></li>
+            <li><b>办公地址</b><span>城市创意产业园 B 座 5 层 影像中心</span></li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">称呼</label>
+              <input id="name" name="name" type="text" placeholder="请输入您的称呼" required>
+            </div>
+            <div class="field">
+              <label for="phone">联系方式</label>
+              <input id="phone" name="phone" type="text" placeholder="手机或邮箱" required>
+            </div>
+            <div class="field">
+              <label for="need">项目类型</label>
+              <select id="need" name="need">
+                <option>企业宣传片</option>
+                <option>产品广告</option>
+                <option>短视频账号代运营</option>
+                <option>活动直播与影像</option>
+                <option>后期剪辑与包装</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="msg">需求简述</label>
+              <textarea id="msg" name="msg" rows="4" placeholder="例如：希望拍摄一支3分钟的品牌片，用于官网与展会"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit" style="width:100%">提交需求</button>
+            <p class="form-note">提交即表示同意我们通过所留方式与您联系，信息仅用于项目沟通。</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>一牛传媒视频</h4>
+        <p>一牛传媒视频专注品牌视频制作与短视频内容运营，服务企业宣传片、产品广告、账号代运营与活动直播等场景，以稳定的交付与真实的创意，陪伴品牌长期成长。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="foot-links">
+          <li><a href="#service">核心服务</a></li>
+          <li><a href="#cases">案例作品</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务范围</h4>
+        <ul class="foot-links">
+          <li><a href="#service">企业宣传片</a></li>
+          <li><a href="#service">产品广告视频</a></li>
+          <li><a href="#service">短视频代运营</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一牛传媒视频 · 保留所有权利</span>
+      <span>以创意为起点，以传播为目标</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="tool-btn" id="shareBtn" type="button" aria-label="分享本页链接">↗</button>
+  <button class="tool-btn" id="topBtn" type="button" aria-label="回到页面顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约一次内容沟通</h3>
+    <p>留下联系方式，一牛传媒视频的策划顾问会在两个工作日内与您联系，初步梳理视频需求与可行的内容方向。</p>
+    <div class="field">
+      <label for="modalContact">联系方式</label>
+      <input id="modalContact" type="text" placeholder="手机或邮箱">
+    </div>
+    <button class="btn btn-primary" id="modalSubmit" type="button" style="width:100%">提交预约</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航选中态 */
+  var anchorLinks = navLinks.querySelectorAll('a');
+  anchorLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      anchorLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var numEl = btn.querySelector('.num');
+      var on = btn.classList.toggle('on');
+      var current = parseInt(numEl.textContent, 10) || base;
+      numEl.textContent = on ? current + 1 : Math.max(0, current - 1);
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 案例筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cases = document.querySelectorAll('#caseGrid .case');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      var key = chip.getAttribute('data-filter');
+      var visible = 0;
+      cases.forEach(function(item){
+        var match = key === 'all' || item.getAttribute('data-cat') === key;
+        item.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      noResult.style.display = visible === 0 ? 'block' : 'none';
+      showToast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var box = q.closest('.faq');
+      var open = box.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 预约弹窗 */
+  var modal = document.getElementById('contactModal');
+  var openModalBtn = document.getElementById('openModalBtn');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('open');
+    var input = document.getElementById('modalContact');
+    if(input) input.focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  if(openModalBtn) openModalBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var v = document.getElementById('modalContact').value.trim();
+    if(!v){
+      showToast('请先填写联系方式');
+      return;
+    }
+    closeModal();
+    showToast('预约已提交，我们会尽快联系您');
+  });
+
+  /* 联系表单 */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!name || !phone){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    showToast('需求已提交，一牛传媒视频将尽快联系您');
+    this.reset();
+  });
+
+  /* 分享与回到顶部 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同事');
+      }).catch(function(){
+        showToast('可复制浏览器地址栏链接分享');
+      });
+    }else{
+      showToast('可复制浏览器地址栏链接分享');
+    }
+  });
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "一牛传媒视频",
+  "alternateName": "一牛传媒视频制作团队",
+  "url": "https://www.yiniuchuanmei.example/",
+  "description": "一牛传媒视频专注品牌视频制作与短视频营销，提供企业宣传片、产品广告、账号代运营与活动直播服务。",
+  "foundingDate": "2016",
+  "knowsAbout": ["企业宣传片制作", "短视频营销", "产品广告拍摄", "短视频账号代运营", "活动直播"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "商务合作",
+    "email": "hello@yiniuchuanmei.example",
+    "telephone": "+86-400-820-0000",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+
+</body>
+</html>
